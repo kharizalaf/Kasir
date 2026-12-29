@@ -1,7 +1,7 @@
 /* PanduSaku POS - Service Worker (Cache-First Offline-First)
  * Naikkan nilai CACHE_VERSION setiap kali Anda memperbarui kode di GitHub Pages.
  */
-const CACHE_VERSION = 'v1.0.1';
+const CACHE_VERSION = 'v1.0.2';
 const CACHE_NAME = `pandusaku-pos-${CACHE_VERSION}`;
 
 const PRECACHE_ASSETS = [
